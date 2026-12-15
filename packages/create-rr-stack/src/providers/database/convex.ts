@@ -26,7 +26,7 @@ export const convexDatabaseProvider = defineProvider({
   label: "Convex",
   requires: [],
   deps: {
-    convex: "^1.51.0",
+    convex: "^1.51.2",
   },
   devDeps: {},
   env: [

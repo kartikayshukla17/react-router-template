@@ -18,8 +18,8 @@ export const firebaseClientProvider = defineProvider({
   id: "firebase-client",
   label: "Firebase client",
   deps: {
-    firebase: "^13.4.0",
-    "firebase-admin": "^14.5.1",
+    firebase: "^13.5.1",
+    "firebase-admin": "^14.6.0",
   },
   devDeps: {},
   env: [

@@ -24,11 +24,11 @@ export const s3PresignedProvider = defineProvider({
   label: "S3 / Cloudflare R2 (presigned upload)",
   requires: [],
   deps: {
-    "@aws-sdk/client-s3": "^3.1173.0",
-    "@aws-sdk/s3-request-presigner": "^3.1173.0",
+    "@aws-sdk/client-s3": "^3.1190.0",
+    "@aws-sdk/s3-request-presigner": "^3.1190.0",
   },
   devDeps: {
-    tsx: "^4.23.15",
+    tsx: "^4.23.16",
   },
   env: [
     {
